@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简易留言板</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 视频背景 -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="1964cddbb4a8747e447d65573c7c207f.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+    <!-- 开头动画容器 -->
+    <div id="intro-animation" class="intro-animation">
+        <!-- 背景气泡装饰 -->
+        <div class="intro-bubbles">
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+            <div class="bubble"></div>
+        </div>
+        
+        <!-- 主要内容 -->
+        <div class="intro-content">
+            <h1>杨家楼简易留言板</h1>
+            <p>注册账号，畅所欲言！只愿你能喜欢</p>
+        </div>
+    </div>
+    <div class="container">
+        <header>
+            <h1>杨家楼简易留言板</h1>
+            <p>注册账号，畅所欲言！ps消息刷新需要发送留言</p>
+        </header>
+        
+        <div class="user-info">
+            <div class="login-form">
+                <input type="text" id="username" placeholder="请输入用户名">
+                <input type="password" id="password" placeholder="请输入密码">
+                <div class="login-buttons">
+                    <button id="register-button" class="btn-register">注册</button>
+                    <button id="login-button" class="btn-login">登录</button>
+                </div>
+            </div>
+            <div id="user-status" class="user-status">
+                <span>未登录</span>
+                <button id="logout-button" class="btn-logout" style="display: none;">退出登录</button>
+            </div>
+        </div>
+        
+        <div class="message-form">
+            <textarea id="message-content" placeholder="写下你的留言..."></textarea>
+            <button id="submit-message" class="btn-submit">发布留言</button>
+        </div>
+        
+        <div class="message-list">
+            <h2>留言列表</h2>
+            <div id="messages-container"></div>
+            <div id="loading" class="loading">加载中...</div>
+            <div id="no-messages" class="no-messages">暂无留言，快来发布第一条留言吧！</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
